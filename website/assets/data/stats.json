@@ -1,0 +1,287 @@
+{
+  "generatedAt": "2026-07-11T08:59:24.117Z",
+  "totalResources": 93,
+  "totalSizeBytes": 168454697,
+  "byBatch": [
+    {
+      "value": "CSE-62",
+      "label": "CSE-62",
+      "count": 50
+    },
+    {
+      "value": "CSE-58",
+      "label": "CSE-58",
+      "count": 28
+    },
+    {
+      "value": "CSE-57",
+      "label": "CSE-57",
+      "count": 7
+    },
+    {
+      "value": "CSE-63",
+      "label": "CSE-63",
+      "count": 5
+    },
+    {
+      "value": "CSE-56",
+      "label": "CSE-56",
+      "count": 1
+    },
+    {
+      "value": "CSE-60",
+      "label": "CSE-60",
+      "count": 1
+    },
+    {
+      "value": "CSE-61",
+      "label": "CSE-61",
+      "count": 1
+    }
+  ],
+  "bySubject": [
+    {
+      "value": "MC & FA",
+      "label": "Math & Financial Analysis",
+      "count": 13
+    },
+    {
+      "value": "Structured Programming",
+      "label": "Structured Programming",
+      "count": 9
+    },
+    {
+      "value": "AD&A",
+      "label": "Algorithm Design & Analysis",
+      "count": 6
+    },
+    {
+      "value": "BEE",
+      "label": "Basic Electrical Engineering",
+      "count": 5
+    },
+    {
+      "value": "DS",
+      "label": "Data Structures",
+      "count": 5
+    },
+    {
+      "value": "DBMS",
+      "label": "DBMS",
+      "count": 5
+    },
+    {
+      "value": "DLD",
+      "label": "Digital Logic Design",
+      "count": 5
+    },
+    {
+      "value": "Physics",
+      "label": "Physics",
+      "count": 4
+    },
+    {
+      "value": "CE",
+      "label": "CE",
+      "count": 2
+    },
+    {
+      "value": "EE&CL",
+      "label": "EE&CL",
+      "count": 2
+    },
+    {
+      "value": "MPI",
+      "label": "MPI",
+      "count": 2
+    },
+    {
+      "value": "OS",
+      "label": "OS",
+      "count": 2
+    },
+    {
+      "value": "TOC",
+      "label": "TOC",
+      "count": 2
+    },
+    {
+      "value": "PED",
+      "label": "Professional Ethics & Development",
+      "count": 1
+    }
+  ],
+  "bySemester": [
+    {
+      "value": "3.2",
+      "label": "Semester 3.2",
+      "count": 11
+    },
+    {
+      "value": "2.2",
+      "label": "Semester 2.2",
+      "count": 7
+    },
+    {
+      "value": "2.1",
+      "label": "Semester 2.1",
+      "count": 5
+    },
+    {
+      "value": "3.3",
+      "label": "Semester 3.3",
+      "count": 5
+    },
+    {
+      "value": "3.1",
+      "label": "Semester 3.1",
+      "count": 4
+    },
+    {
+      "value": "1.1",
+      "label": "Semester 1.1",
+      "count": 2
+    },
+    {
+      "value": "1.2",
+      "label": "Semester 1.2",
+      "count": 2
+    }
+  ],
+  "bySection": [
+    {
+      "value": "General",
+      "label": "General",
+      "count": 93
+    }
+  ],
+  "byResourceType": [
+    {
+      "value": "Image",
+      "label": "Image",
+      "count": 21
+    },
+    {
+      "value": "Document",
+      "label": "Document",
+      "count": 17
+    },
+    {
+      "value": "Lab Report",
+      "label": "Lab Report",
+      "count": 9
+    },
+    {
+      "value": "Assignment",
+      "label": "Assignment",
+      "count": 7
+    },
+    {
+      "value": "Final Exam",
+      "label": "Final Exam",
+      "count": 7
+    },
+    {
+      "value": "Notes",
+      "label": "Notes",
+      "count": 6
+    },
+    {
+      "value": "Report",
+      "label": "Report",
+      "count": 6
+    },
+    {
+      "value": "Code",
+      "label": "Code",
+      "count": 4
+    },
+    {
+      "value": "Midterm",
+      "label": "Midterm",
+      "count": 3
+    },
+    {
+      "value": "Question Bank",
+      "label": "Question Bank",
+      "count": 3
+    },
+    {
+      "value": "Result",
+      "label": "Result",
+      "count": 3
+    },
+    {
+      "value": "Class Test",
+      "label": "Class Test",
+      "count": 2
+    },
+    {
+      "value": "Course List",
+      "label": "Course List",
+      "count": 2
+    },
+    {
+      "value": "Class Notes",
+      "label": "Class Notes",
+      "count": 1
+    },
+    {
+      "value": "Revision Notes",
+      "label": "Revision Notes",
+      "count": 1
+    },
+    {
+      "value": "Study Guide",
+      "label": "Study Guide",
+      "count": 1
+    }
+  ],
+  "byExtension": [
+    {
+      "value": "pdf",
+      "label": "PDF",
+      "count": 52
+    },
+    {
+      "value": "jpg",
+      "label": "JPG",
+      "count": 18
+    },
+    {
+      "value": "jpeg",
+      "label": "JPEG",
+      "count": 8
+    },
+    {
+      "value": "md",
+      "label": "MD",
+      "count": 5
+    },
+    {
+      "value": "c",
+      "label": "C",
+      "count": 3
+    },
+    {
+      "value": "cpp",
+      "label": "CPP",
+      "count": 3
+    },
+    {
+      "value": "docx",
+      "label": "DOCX",
+      "count": 2
+    },
+    {
+      "value": "html",
+      "label": "HTML",
+      "count": 1
+    },
+    {
+      "value": "txt",
+      "label": "TXT",
+      "count": 1
+    }
+  ]
+}

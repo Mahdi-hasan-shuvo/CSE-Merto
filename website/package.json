@@ -1,0 +1,15 @@
+{
+  "name": "cse-merto-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency static site generator for the CSE-Merto student resource hub.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "generate": "node scripts/generate-resources.js && node scripts/generate-pages.js",
+    "icons": "node scripts/generate-icons.js && node scripts/generate-og-image.js",
+    "build": "npm run generate && node scripts/stage-site.js",
+    "serve": "node scripts/serve.js"
+  }
+}

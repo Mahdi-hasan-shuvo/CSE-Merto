@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+
+  "_comment_batches": "Every top-level folder is treated as a batch automatically (regex-derived label). List a batch here only to override its layout or display name. structure: 'semester-first' (default) means the next folder segment is a semester, then optionally a subject. 'subject-first' means the next folder segment is a subject directly, with no semester layer.",
+  "batches": {
+    "CSE-62": { "structure": "subject-first" }
+  },
+  "batchDefaultStructure": "semester-first",
+  "batchFolderPattern": "CSE-?\\s*(\\d+)",
+  "batchLabelTemplate": "CSE-$1",
+
+  "_comment_semesters": "A folder or filename token matching one of these patterns is recognized as a semester. Keys are the canonical semester label shown in the UI.",
+  "semesterPatterns": [
+    { "semester": "1.1", "pattern": "\\bsem(?:ester)?[\\s_-]*1\\.1\\b|\\b1\\.1\\b" },
+    { "semester": "1.2", "pattern": "\\bsem(?:ester)?[\\s_-]*1\\.2\\b|\\b1\\.2\\b" },
+    { "semester": "1.3", "pattern": "\\bsem(?:ester)?[\\s_-]*1\\.3\\b|\\b1\\.3\\b" },
+    { "semester": "2.1", "pattern": "\\bsem(?:ester)?[\\s_-]*2\\.1\\b|\\b2\\.1\\b" },
+    { "semester": "2.2", "pattern": "\\bsem(?:ester)?[\\s_-]*2\\.2\\b|\\b2\\.2\\b" },
+    { "semester": "2.3", "pattern": "\\bsem(?:ester)?[\\s_-]*2\\.3\\b|\\b2\\.3\\b" },
+    { "semester": "3.1", "pattern": "\\bsem(?:ester)?[\\s_-]*3\\.1\\b|\\b3\\.1\\b" },
+    { "semester": "3.2", "pattern": "\\bsem(?:ester)?[\\s_-]*3\\.2\\b|\\b3\\.2\\b" },
+    { "semester": "3.3", "pattern": "\\bsem(?:ester)?[\\s_-]*3\\.3\\b|\\b3\\.3\\b" },
+    { "semester": "4.1", "pattern": "\\bsem(?:ester)?[\\s_-]*4\\.1\\b|\\b4\\.1\\b" },
+    { "semester": "4.2", "pattern": "\\bsem(?:ester)?[\\s_-]*4\\.2\\b|\\b4\\.2\\b" },
+    { "semester": "4.3", "pattern": "\\bsem(?:ester)?[\\s_-]*4\\.3\\b|\\b4\\.3\\b" }
+  ],
+
+  "_comment_subjects": "Known course codes and their full names, taken from the project's own README where possible. aliases are folder-name variants that should map to this subject. A folder that doesn't match any alias here still becomes a subject automatically (ad hoc), using the folder name as both code and name — nothing is dropped, and no full name is invented for a code we don't actually know.",
+  "subjects": [
+    { "code": "AD&A", "name": "Algorithm Design & Analysis", "aliases": ["AD&A", "ADA", "AD & A"] },
+    { "code": "BEE", "name": "Basic Electrical Engineering", "aliases": ["BEE"] },
+    { "code": "DLD", "name": "Digital Logic Design", "aliases": ["DLD"] },
+    { "code": "DS", "name": "Data Structures", "aliases": ["DS"] },
+    { "code": "MC & FA", "name": "Math & Financial Analysis", "aliases": ["MC & FA", "MC&FA", "MC and FA"] },
+    { "code": "PED", "name": "Professional Ethics & Development", "aliases": ["PED"] },
+    { "code": "Physics", "name": "Physics", "aliases": ["Physics"] },
+    { "code": "Structured Programming", "name": "Structured Programming", "aliases": ["Structured_programming", "Structured Programming", "SP"] }
+  ],
+
+  "_comment_resourceTypes": "Matched (case-insensitive) against the full relative file path, in order — first match wins. A folder segment that matches one of these patterns is treated as a resource-type/category hint, not as a subject name (e.g. a 'RESULTS' folder).",
+  "resourceTypeRules": [
+    { "type": "Lab Report", "pattern": "\\blab\\b" },
+    { "type": "Assignment", "pattern": "assign?ment|assimnent|assigment" },
+    { "type": "Midterm", "pattern": "mid[\\s_-]*term" },
+    { "type": "Class Test", "pattern": "\\bct\\b|class[\\s_-]*test" },
+    { "type": "Result", "pattern": "result" },
+    { "type": "Course List", "pattern": "course[\\s_-]*list" },
+    { "type": "Revision Notes", "pattern": "revision" },
+    { "type": "Study Guide", "pattern": "\\bguide\\b" },
+    { "type": "Question Bank", "pattern": "question|\\bmcq\\b|\\bqs\\b" },
+    { "type": "Class Notes", "pattern": "\\bnotes\\b|class[\\s_-]*notes" },
+    { "type": "Final Exam", "pattern": "\\bfinal\\b" },
+    { "type": "Report", "pattern": "report" }
+  ],
+  "extensionTypeFallback": {
+    "pdf": "Document", "docx": "Document", "doc": "Document", "html": "Document",
+    "pptx": "Document", "ppt": "Document", "xlsx": "Document", "xls": "Document", "csv": "Document",
+    "md": "Notes", "txt": "Notes",
+    "c": "Code", "cpp": "Code", "h": "Code", "hpp": "Code", "py": "Code", "java": "Code", "js": "Code",
+    "jpg": "Image", "jpeg": "Image", "png": "Image", "gif": "Image", "webp": "Image",
+    "zip": "Archive", "rar": "Archive"
+  },
+  "resourceTypeDefault": "Other",
+
+  "extensionAllowlist": [
+    "pdf", "doc", "docx", "ppt", "pptx", "xls", "xlsx", "csv",
+    "md", "txt", "html",
+    "c", "cpp", "h", "hpp", "py", "java", "js",
+    "jpg", "jpeg", "png", "gif", "webp", "svg",
+    "zip", "rar"
+  ],
+
+  "ignore": {
+    "exactPaths": ["README.md", "LICENSE", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "SECURITY.md"],
+    "globPatterns": ["website/**", ".github/**"]
+  },
+
+  "sectionPattern": "\\b\\d{2}\\s*([A-Za-z])\\b(?!\\d)",
+  "sectionFallback": "General",
+
+  "featured": []
+}

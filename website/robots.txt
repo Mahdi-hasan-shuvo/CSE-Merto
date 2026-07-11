@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahdi-hasan-shuvo.github.io/CSE-Merto/sitemap.xml

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSE-Merto — Metropolitan University CSE Resource Hub</title>
+  <meta name="description" content="Browse and download Metropolitan University CSE notes, assignments, lab reports, question papers and more — organized by batch, semester, subject and resource type." />
+  <link rel="canonical" href="https://mahdi-hasan-shuvo.github.io/CSE-Merto/" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
+  <meta name="theme-color" content="#2563eb" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CSE-Merto" />
+  <meta property="og:title" content="CSE-Merto — Metropolitan University CSE Resource Hub" />
+  <meta property="og:description" content="Browse and download Metropolitan University CSE notes, assignments, lab reports, question papers and more — organized by batch, semester, subject and resource type." />
+  <meta property="og:image" content="https://mahdi-hasan-shuvo.github.io/CSE-Merto/assets/img/og-cover.png" />
+  <meta property="og:url" content="https://mahdi-hasan-shuvo.github.io/CSE-Merto/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CSE-Merto — Metropolitan University CSE Resource Hub" />
+  <meta name="twitter:description" content="Browse and download Metropolitan University CSE notes, assignments, lab reports, question papers and more." />
+  <meta name="twitter:image" content="https://mahdi-hasan-shuvo.github.io/CSE-Merto/assets/img/og-cover.png" />
+
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "CSE-Merto",
+    "url": "https://mahdi-hasan-shuvo.github.io/CSE-Merto/",
+    "description": "Metropolitan University CSE student resource hub — notes, assignments, lab reports and question papers.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://mahdi-hasan-shuvo.github.io/CSE-Merto/browse.html?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        CSE-Merto
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" data-open="false">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="browse.html">Browse Resources</a></li>
+          <li><a href="browse.html?sort=newest">Recently Added</a></li>
+          <li><a href="https://github.com/Mahdi-hasan-shuvo/CSE-Merto" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-icon theme-toggle" data-action="toggle-theme" aria-pressed="false" aria-label="Toggle dark mode">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke-linecap="round"/></svg>
+        </button>
+        <button type="button" class="btn btn-icon btn-outline nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-content">
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="eyebrow">Metropolitan University · CSE Department</span>
+        <h1>Find your notes, assignments &amp; question papers in seconds</h1>
+        <p class="lede">Every batch, semester, subject and resource type from the CSE-Merto archive — searchable, filterable, and always up to date with what's on GitHub.</p>
+
+        <div class="search-shell">
+          <form id="hero-search-form" class="search-box" role="search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3" stroke-linecap="round"/></svg>
+            <label for="hero-search-input" class="visually-hidden">Search resources</label>
+            <input id="hero-search-input" type="search" autocomplete="off" placeholder="Search by title, subject, batch, semester…" />
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+          <div id="hero-search-suggestions" class="search-suggestions" hidden></div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat"><strong data-stat="total">—</strong><span>Resources</span></div>
+          <div class="hero-stat"><strong data-stat="batches">—</strong><span>Batches</span></div>
+          <div class="hero-stat"><strong data-stat="subjects">—</strong><span>Subjects</span></div>
+          <div class="hero-stat"><strong data-stat="types">—</strong><span>Resource types</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <div><span class="eyebrow">Browse</span><h2>By Batch</h2></div>
+        <a class="btn btn-ghost btn-sm" href="browse.html">View all resources →</a>
+      </div>
+      <div id="browse-by-batch" class="bento-grid"><div class="skeleton-card"></div></div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <div><span class="eyebrow">Browse</span><h2>By Semester</h2></div>
+      </div>
+      <div id="browse-by-semester" class="bento-grid"><div class="skeleton-card"></div></div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <div><span class="eyebrow">Browse</span><h2>By Subject</h2></div>
+      </div>
+      <div id="browse-by-subject" class="bento-grid"><div class="skeleton-card"></div></div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <div><span class="eyebrow">Browse</span><h2>By Resource Type</h2></div>
+      </div>
+      <div id="browse-by-type" class="bento-grid"><div class="skeleton-card"></div></div>
+    </section>
+
+    <section id="featured-section" class="section container" hidden>
+      <div class="section-head">
+        <div><span class="eyebrow">Handpicked</span><h2>Featured Resources</h2></div>
+      </div>
+      <div id="featured-grid" class="resource-grid"></div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <div><span class="eyebrow">Fresh</span><h2>Recently Added</h2></div>
+        <a class="btn btn-ghost btn-sm" href="browse.html?sort=newest">See everything →</a>
+      </div>
+      <div id="recently-added" class="resource-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>CSE-Merto is a student-run, open resource archive for Metropolitan University CSE students. Content stays the property of its original authors — see <a href="https://github.com/Mahdi-hasan-shuvo/CSE-Merto#content--licensing">Content &amp; Licensing</a>.</p>
+      <ul class="footer-links">
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="https://github.com/Mahdi-hasan-shuvo/CSE-Merto" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/Mahdi-hasan-shuvo/CSE-Merto/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contribute</a></li>
+        <li><a href="https://github.com/Mahdi-hasan-shuvo/CSE-Merto/issues/new/choose" target="_blank" rel="noopener">Report an issue</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <dialog id="preview-dialog" class="preview-dialog" aria-labelledby="preview-title">
+    <div class="preview-head">
+      <div>
+        <h3 id="preview-title">Preview</h3>
+        <p id="preview-subtitle" class="faint"></p>
+      </div>
+      <button type="button" class="btn btn-icon btn-ghost" data-action="close-preview" aria-label="Close preview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="preview-body" id="preview-body"></div>
+    <div class="preview-footer" id="preview-footer"></div>
+  </dialog>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
